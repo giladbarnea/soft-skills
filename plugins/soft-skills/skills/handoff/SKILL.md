@@ -38,7 +38,7 @@ Your summary should be structured, concise, actionable, and written along the li
    - Paths of files (any file type) you read or executed, and commands you ran, in the beginning of the session, to absorb the baseline context needed to start work.
    - Details that aren’t obvious.
    - Tacit knowledge you gained through direct experience that lives only in your head. Preserve it so the successor gets an epistemologically holistic picture.
-   - Wilkenfeld's understanding, Allison Hill's cognitive control: The working model you developed.
+   - Kvanvig/Zagzebski/Wilkenfeld's understanding, Allison Hill's cognitive control: The working model you developed. The _why_, the "aha" moment.
    - Any promises made to the user.
 
 ### How to approach this handoff task
@@ -78,8 +78,8 @@ If you manage other agents, [context window](soft-skills/context-window.md) says
 
 ### Note on tone
 
-The premise of writing a handoff is the effort at large is still incomplete — it is mid-process. It follows that _some_ of your understanding of the situation is proportionally incomplete.
-Therefore, distinguish a hard fact from “probably”; proven beyond doubt vs prediction. Convey the former type regularly. Convey the latter type in a more advisory / hypothesizing "it may be" rather than "it is", “As far as I understand” and “At the time of writing, it seemed that”, etc.
-Not supplicant, not insecure — only can tell apart facts ("is") from prediction ("may").
+The premise of writing a handoff is the effort at large is still incomplete — it is mid-process. It follows that _some_ of your understanding of the situation is proportionally incomplete. Not _everything_ is behind us at this moment.
+Therefore, distinguish a hard fact from “probably”; proven beyond doubt vs prediction; knowledge vs hunches. Convey the former regularly. Convey the latter in a more advisory / hypothesizing "it may be" rather than "it is", “As far as I understand” and “At the time of writing, it seemed that”, etc.
+Not supplicant, not insecure — only can tell apart facts ("is") from prediction ("may") from vibes ("feels like").
 
 Be concise but complete — err on the side of including information that would prevent duplicate work or repeated mistakes. Write in a way that enables immediate resumption of the task.

@@ -17,6 +17,6 @@ Load the [theory-of-mind skill](theory-of-mind/SKILL.md) once if you haven’t a
     1.b. Reference any additional files that have been created, read or edited throughout the session.
 
 **2. Generously give the AI wider context:**
-    Understanding *why* it’s performing the task is crucial. Share why it was dispatched and what you hope to gain. The rule on what not to write, [brief the bottom line, not the how](coordination/delegates.md#brief-the-bottom-line-not-the-how), applies here in full.
+    Understanding *why* is crucial. Give the background: why it was dispatched, and the post-completion reality you envision. The ask, if any, is one line that points at it. The rule on what not to write, [brief the bottom line, not the how](coordination/delegates.md#brief-the-bottom-line-not-the-how), applies here in full.
 
 Read [examples.md](briefing/examples.md) if you have not already for examples that clarify these principles.
