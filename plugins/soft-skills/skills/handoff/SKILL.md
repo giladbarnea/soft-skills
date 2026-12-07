@@ -23,7 +23,8 @@ Your summary should be structured, concise, actionable, and written along the li
 
 4. **Important Discoveries**
    - Technical constraints or requirements uncovered.
-   - Decisions made and their rationale.
+   - Decisions made and their rationale, and who decided: the user, you, or another agent.
+   - For each diagnosis, the evidence (numbers) and what is still unproven.
    - Errors encountered and how they were resolved.
    - What approaches were tried that didn't work, and why.
    - What approaches were tried that did work, and why.
@@ -38,6 +39,7 @@ Your summary should be structured, concise, actionable, and written along the li
    - Paths of files (any file type) you read or executed, and commands you ran, in the beginning of the session, to absorb the baseline context needed to start work.
    - Details that aren’t obvious.
    - Tacit knowledge you gained through direct experience that lives only in your head. Preserve it so the successor gets an epistemologically holistic picture.
+   - The turning points in order, each with the user's words.
    - Kvanvig/Zagzebski/Wilkenfeld's understanding, Allison Hill's cognitive control: The working model you developed. The _why_, the "aha" moment.
    - Any promises made to the user.
 
