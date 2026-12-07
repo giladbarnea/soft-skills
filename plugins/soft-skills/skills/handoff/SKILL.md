@@ -37,6 +37,7 @@ Your summary should be structured, concise, actionable, and written along the li
 6. **Context to Preserve**
    - User preferences or style requirements.
    - Paths of files (any file type) you read or executed, and commands you ran, in the beginning of the session, to absorb the baseline context needed to start work.
+   - The path of your own session file, with an index of its chapters. A chapter is a large unit of work: a new chapter starts when your answer to "what are you working on now?" changes materially. For each chapter, give its start timestamp, what it covers, and what a successor would go back to it for. The raw session holds the depth that this summary leaves out.
    - Details that aren’t obvious.
    - Tacit knowledge you gained through direct experience that lives only in your head. Preserve it so the successor gets an epistemologically holistic picture.
    - The turning points in order, each with the user's words.
