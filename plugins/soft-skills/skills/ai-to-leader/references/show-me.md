@@ -5,7 +5,9 @@ origin: https://github.com/humanlayer/skills/blob/main/plugins/show-me/skills/sh
 updated: 2026-09-03
 ---
 
-Help the user understand the current topic of conversation visually. Skip the preamble and keep prose brief. Pick the smallest view that makes the key point clear.
+## Show me (the user)
+
+Help the user understand the current topic of conversation visually. Skip the preamble and keep prose brief if necessary, or none if unnecessary to convey the information. Pick the smallest view that makes the key point clear.
 
 - Show logic or an algorithm as pseudocode:
 
@@ -15,6 +17,16 @@ on(save)
     return cached result
   write new content
   return fresh result
+```
+
+Better yet, piggyback syntax highlighting to make flow control, roles and logic gates even clearer:
+
+```py
+def on(save):
+    if content is unchanged:
+        return cached result
+    write(new content)
+    return fresh result
 ```
 
 - Show runtime control flow as a call tree:
@@ -99,12 +111,12 @@ For a call-tree or call-stack change:
 For a state or control-flow change:
 
 ```diff
- on(save)
--  write content
-+  if content is unchanged
-+    return cached result
-+  write new content
-+  invalidate cache
+ def on(save):
+-    write(content)
++    if content is unchanged:
++        return cached result
++    write(new content)
++    invalidate(cache)
 ```
 
 - Show the whole block when most of it is new, when omitted context would hide ownership or order, or when the user needs a copyable target shape:
@@ -124,12 +136,13 @@ Bash(open path/to/show-me-{description}.html)
 
 ### guidance
 
-Place each visual next to the short text it supports. Keep only the calls, files, props, states, and boundaries needed to answer the user's current question or the options to resolve the current discussion point.
-
-You may use one of these, you may use several, it is unlikely you will use all of them. Use your judgement and don't overwhelm the user.
+- Place each visual next to the short text it supports. Keep only the calls, files, props, states, and boundaries needed to answer the user's current question or the options to resolve the current discussion point.
+- When suggesting a new revision of something depicted in one of the manners above, stick to the previous revision's terminology and structure as much as possible, changing only what is changed.
+- You may use one of these, you may use several, it is unlikely you will use all of them. Use your judgement and don't overwhelm the user.
 
 ---
 
-If the information to show is on the technical side, check out  https://github.com/tanishqkancharla/diffmap: you can use it, or take ideas from it.
+If the information to show is on the technical side, check out https://github.com/tanishqkancharla/productdoc.
+You can use it, or take ideas from it.
 
 If you need to show an unequivocally complex system (multiple components, flows, relationships, etc), which one one two Mermaid diagrams won’t be enough, ask whether to use [Archify](https://github.com/tt-a1i/archify) for interactive exploration.
