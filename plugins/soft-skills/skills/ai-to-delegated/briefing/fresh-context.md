@@ -10,7 +10,7 @@ Read [forked-context.md](briefing/forked-context.md) if you have not already for
 
 This section is a communication rulebook to all cases where an AI requests something from another AI: down, sideways and up — leader to sub-agent, leader to team, teammate to teammate, and delegated to leader.
 
-Load the [theory-of-mind skill](theory-of-mind/SKILL.md) once if you haven’t already. It provides the framework behind this section.
+Load `theory-of-mind` once if you haven’t already. It provides the framework behind this section.
 
 **1. Orient the agent to the project:**
     1.a. Tell the AI agent to *load the skills and files your leader has referenced* throughout the session. That’s the baseline common ground. Do not repeat the content of those skills and files in your instructions. Do not repeat contents or instructions from system prompts, because the agent already has them out of the box.

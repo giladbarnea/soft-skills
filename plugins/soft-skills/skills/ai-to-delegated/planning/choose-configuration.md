@@ -82,7 +82,7 @@ These are examples to generalize from, not an exhaustive list or required struct
 Read [delegate coordination](coordination/delegates.md) before dispatching.
 If the recipient does not share your context, read [fresh-context briefing](briefing/fresh-context.md).
 Since teammates talk to each other, tell each of them to load [peer coordination](coordination/peers.md), alongside the project context they need.
-If you are spawning an adversary among them, tell it to load the [peer-review skill](peer-review/SKILL.md) too.
+If you are spawning an adversary among them, tell it to load `peer-review` too.
 
 Agents and teams can take a long time to run. Give a generous timeout.
 

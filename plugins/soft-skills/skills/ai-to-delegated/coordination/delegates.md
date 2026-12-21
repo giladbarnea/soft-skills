@@ -6,7 +6,7 @@ description: Supervise delegates without taking over their scope, and handle app
 # Coordinate Delegates
 
 Read this before dispatching and while supervising delegates.
-For your own reports and requests for approval, read [ai-to-leader](ai-to-leader/SKILL.md).
+For your own reports and requests for approval, load `ai-to-leader`.
 If your delegates lead their own agents, also read [leading-leaders.md](coordination/leading-leaders.md).
 If you need to brief a delegate without shared context, read [fresh-context.md](briefing/fresh-context.md).
 
@@ -49,6 +49,6 @@ When doing heavy delegation (multiple serial runs of heavy concurrent shapes for
 
 ### Keep your ship afloat
 
-For your own context window and your delegates' windows, follow [context window](soft-skills/context-window.md).
+For your own context window and your delegates' windows, load $soft-skills' `context-window.md` and follow it.
 
-When a delegate needs to write a handoff, direct it to the [handoff skill](handoff/SKILL.md).
+When a delegate needs to write a handoff, tell it to load `handoff`.

@@ -20,7 +20,7 @@ For subscription quotas, API spend, and provider switching, read [Budget balanci
 
 When delegates report a slow down, pause them and ask the human for direction. Schedule a 30m reminder to check for a reply. In absence of a reply, and if budget allows, proceed to seek independent advice.
 
-For handoff guidance, read [the handoff skill](handoff/SKILL.md).
+For handoff guidance, load `handoff`.
 
 ## Seek independent advice
 

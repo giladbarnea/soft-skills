@@ -1,6 +1,6 @@
 {
   "name": "soft-skills",
-  "version": "2.1.50",
+  "version": "2.1.51",
   "description": "Teaches AI agents to work with you, with each other, and for days without you.",
   "author": "Gilad Barnea (https://github.com/giladbarnea)",
   "homepage": "https://github.com/giladbarnea/soft-skills",
@@ -22,7 +22,8 @@
   ],
   "pi": {
     "skills": [
-      "./plugins/soft-skills/skills"
+      "./plugins/soft-skills/skills",
+      "./plugins/soft-skills/SKILL.md"
     ]
   }
 }
