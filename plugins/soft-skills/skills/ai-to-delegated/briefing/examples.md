@@ -33,13 +33,14 @@ These illustrate [brief the bottom line, not the how](coordination/delegates.md#
 </example-2>
 
 <example-3>
-  <negative-example-3 why-bad="main agent prescribes how to review its work, repeats the peer-review skill’s contents. moreover, agent puts words in the user’s mouth, who did not emphasize any specific aspects.">
-    User to main agent: "Spawn a sub-agent to review your work."
-    Main agent spawns a sub-agent and prompts it: "Load the load-project-context and peer-review skills. The user asked me to <user request>. I’ve made an attempt to complete the task. Review my work (the current main dirty tree). do you spot any blindspots, bugs, or opportunities to achieve the same results with a simpler, collapsed approach? if you find any, please suggest a specific alternative implementation that is simpler and achieves the same results."
+  Example 3 settings: the user asked that a teammate can reach the main agent with the tool that messages other teammates. The work makes that possible, and leaves a second, older tool in place that does only this. Nobody has asked whether the older tool is still needed.
+  <negative-example-3 why-bad="main agent tells the reviewer where not to look. It presents its own decision as settled, says what is tested, and points at one part. The reviewer checks the code against that decision, finds no fault, and approves two tools for one job">
+    User to main agent: "Get this reviewed. I'm mostly interested in opportunities to get the same result more simply."
+    Main agent spawns a sub-agent and prompts it: "Review this change against the finished design in `DESIGN.md`. The older tool stays, because running agents know it. All tests pass on both versions. Look closely at how the target name is resolved."
   </negative-example-3>
-  <positive-example-3 why-good="main agent writes as simple a prompt as possible. adds only what is necessary to get the reviewer up to speed. does not put words in the user’s mouth. does propagate the user’s explicit emphasis">
-    User to main agent: "Spawn a sub-agent to review your work. I’m mostly interested in blindspots in the implementation, bugs, and opportunities to get the same results with a simpler, collapsed approach."
-    Main agent spawns a sub-agent and prompts it: "Load the load-project-context and peer-review skills. The user asked me to <user request>. I’ve made an attempt to complete the task. Review my work (the current main dirty tree). Do you spot any blindspots, bugs, or opportunities to achieve the same results with a simpler, collapsed approach?"
+  <positive-example-3 why-good="main agent gives only the requirements, in the user's words, and two commit SHAs. The user's own emphasis travels inside the quote. Free to look everywhere, the reviewer asks why there are still two tools">
+    User to main agent: "Get this reviewed. I'm mostly interested in opportunities to get the same result more simply."
+    Main agent spawns a sub-agent and prompts it: "The user has given me this task: <the user's request, verbatim>. About this review, the user said: 'I'm mostly interested in opportunities to get the same result more simply.' The work is in <repository path>: <sha before> to <sha after>. Load the `peer-review` skill and follow its `references/peer-review-instructions.md` reference."
   </positive-example-3>
 </example-3>
 

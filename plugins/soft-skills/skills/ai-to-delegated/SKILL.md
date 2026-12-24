@@ -18,6 +18,7 @@ For relationship definitions, load $soft-skills' `roles.md`.
 | The session appears to span multiple hours or more | Also [Many-hours supervision](coordination/many-hours-supervision.md) |
 | Balancing quotas or spend | [Budget balancing](coordination/budget-balancing.md) |
 | Requesting work from an agent without shared context | [Fresh-context briefing](briefing/fresh-context.md) |
+| Asking for an independent review of work, yours or a delegate's | `peer-review`'s `references/self-peer-review.md` |
 | Briefing an agent with inherited context window | [Forked-context briefing](briefing/forked-context.md) |
 | Examples of briefing delegates | [Briefing examples](briefing/examples.md) |
 | Working alongside peers | [Peer coordination](coordination/peers.md) |

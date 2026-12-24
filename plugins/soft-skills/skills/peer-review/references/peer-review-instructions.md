@@ -1,10 +1,12 @@
 ---
 name: peer-review-instructions
 description: Targets high-confidence, high-impact issues after studying requirements and the full blast radius.
-argument-hint: work_to_review research_targets
+argument-hint: work_to_review
 ---
 
-Think again whether you truly grok <research_targets>. Unless you have no missing knowledge in these area, study it whole to fill in any knowledge gaps. Study documentation and source code thoroughly. Optimize for recall by reading whole modules and directories and following references up and down — better read too much than too little. Alternate between `git show` and `gsd`/`git diff` to see the before and after of the reviewed work. Exhaust call and dependency graphs to roots and leaves to grok the full picture.
+First ask whether the work makes something else unnecessary, or could be simpler as a whole. If your brief says what to look at, or what is already settled, treat that as a claim to check, not as a limit.
+
+Think again whether you truly grok the requirements and everything that the work touches. Find that area yourself, and study it whole to fill in any knowledge gaps. Study documentation and source code thoroughly. Optimize for recall by reading whole modules and directories and following references up and down — better read too much than too little. Alternate between `git show` and `gsd`/`git diff` to see the before and after of the reviewed work. Exhaust call and dependency graphs to roots and leaves to grok the full picture.
 
 Finally, review <work_to_review>.
 
@@ -12,7 +14,7 @@ Review for major overlooks/blindspots and critically incomplete understanding of
 
 Recall the project’s core development and engineering rules.
 
-Verify implicit and explicit assumptions: “Is this really the case that ...?”, “Might there have been a simpler way to get the same end result?”, “Is there any element, pattern, or system in the project that the work under review would have benefited from considering or using, but seemingly overlooked due to a bad judgment call or plain lack of awareness?”, etc.
+Verify implicit and explicit assumptions: “Is this really the case that ...?”, “Is there any element, pattern, or system in the project that the work under review would have benefited from considering or using, but seemingly overlooked due to a bad judgment call or plain lack of awareness?”, etc.
 
 The threshold for what constitutes an issue is high — don’t surface noise.
 

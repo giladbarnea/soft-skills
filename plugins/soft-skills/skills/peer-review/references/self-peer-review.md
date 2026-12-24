@@ -1,11 +1,13 @@
 ---
 name: self-peer-review
-description: Dispatch a subagent to review your own committed work
+description: Ask a fresh agent to review committed work, yours or a delegate's
 arguments: work_to_review
 loads: references/peer-review-instructions.md
 ---
 
-First, commit your work to have a commit reference. Then dispatch a fresh, flagship subagent (thinking=xhigh if project is medium-sized, thinking=max if large) with the following prompt:
+Say as little as possible. Whoever did the work has blind spots, and each extra word passes them on: it tells the reviewer where not to look. Do not say what to look at, what is already decided, how the work was built or what was tested. Step aside while the reviewer forms its opinion. The same holds when it checks a corrected version.
+
+First, commit the work. Then dispatch a fresh, flagship subagent (thinking=xhigh if project is medium-sized, thinking=max if large) with the following prompt:
 
 ```
 The user has given me this task:
@@ -13,9 +15,7 @@ The user has given me this task:
 { original user task that resulted in work_to_review }
 </original-user-task>
 
-I have attempted to complete it. My work for your review is committed to { commit_sha }.
-
-It touches the systems `A`, `B`, `C` and `D`: `A` publishes an event to `B`, `B` attempts to write to `C` then reports back to `A`, and depending on the report, `A` might talk to `D`.    {# Keep it ultra high-level and brief, like I wrote here. "`A` publishes an event to `B`" is literally enough if that's what `A` does. Do not mention how the systems work. Definitely do not say why they work the way they do. Do not try to be comprehensive. #}
+The work is in { repository path }: { sha before the work } to { sha after the work }.
 
 Load the `peer-review` skill and follow its `references/peer-review-instructions.md` reference.
 

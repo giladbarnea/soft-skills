@@ -19,4 +19,6 @@ Load `theory-of-mind` once if you haven’t already. It provides the framework b
 **2. Generously give the AI wider context:**
     Understanding *why* is crucial. Give the background: why it was dispatched, and the post-completion reality you envision. The ask, if any, is one line that points at it. The rule on what not to write, [brief the bottom line, not the how](coordination/delegates.md#brief-the-bottom-line-not-the-how), applies here in full.
 
+**An independent reviewer is the exception.** Give it the requirements, in the words of whoever asked, and two commit SHAs, before and after. No more than its form in the `peer-review` skill's `references/self-peer-review.md` asks for. Whoever did the work has blind spots, and each extra word tells the reviewer where not to look. A restaurant owner does not tell the auditor to inspect only kitchen A.
+
 Read [examples.md](briefing/examples.md) if you have not already for examples that clarify these principles.
