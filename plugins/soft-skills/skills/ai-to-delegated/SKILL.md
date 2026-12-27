@@ -13,7 +13,7 @@ For relationship definitions, load $soft-skills' `roles.md`.
 | --- | --- |
 | Deciding whether delegation is worthwhile | [When to delegate](planning/when-to-delegate.md) |
 | Choosing or changing a delegation shape and agents' configuration | [Choose a configuration](planning/choose-configuration.md) |
-| The harness cannot set the model, thinking, or fork you chose | [Dispatch outside the harness](planning/dispatch-outside-the-harness.md) |
+| The harness cannot run the model you chose, or cannot set its thinking or fork | [Dispatch outside the harness](planning/dispatch-outside-the-harness.md) |
 | About to dispatch, or currently supervising delegates | [Delegate coordination](coordination/delegates.md) |
 | The session appears to span multiple hours or more | Also [Many-hours supervision](coordination/many-hours-supervision.md) |
 | Balancing quotas or spend | [Budget balancing](coordination/budget-balancing.md) |
