@@ -37,12 +37,12 @@ Three tiers. Confirm the pick with your leader. Model names are examples as of D
 | Tier | Task | Model | Thinking |
 | --- | --- | --- | --- |
 | Judgment | Making decisions, judging what matters more, deep understanding and expertise, large knowledge space, nuance, connection-mapping and synthesis (the bigger picture), or managing agents | Big or flagship | ≥ high |
-| Implementation | Decisions already made, judgment and vision clear; the work only needs implementing | Medium, or big for harder cases. Not flagship | Medium: ≥ high. Big: low to medium |
+| Implementation | Decisions already made, judgment and vision clear; the work only needs implementing | Medium or big. Not flagship | Medium to high. Harder cases: high to xhigh |
 | Search | Rudimentary, bounded, read-only where/what/classify/needle-in-haystack | Small or medium | Small: ≥ high. Medium: low |
 
-**Big vs. flagship, in the judgment tier.** Big models (Gemini Helium, GPT Sol) are the economic choice for long, ongoing, many-step missions. They are very capable workhorses even if not the absolute cutting edge. Flagship models (Claude Opus, GPT Astra, Gemini Neon) fit bounded tasks where the more intelligence the better: an unbiased review, an external advisor, root cause analysis of a complex issue, navigating multi-faceted tradeoffs.
+**Big vs. flagship, in the judgment tier.** Big models (Gemini Helium, GPT Sol) are the economic choice for long, ongoing, many-step missions. They are very capable workhorses even if not the absolute cutting edge. Flagship models (Claude Opus, GPT Astra, Gemini Neon) fit bounded tasks where the more intelligence the better: planning, design, an unbiased review, an external advisor, root cause analysis of a complex issue, navigating multi-faceted tradeoffs.
 
-**Medium vs. big, in the implementation tier.** Medium (Claude Sonnet, or Gemini Helium or GPT Sol at low thinking) when the work is mostly straightforward. Big at low to medium thinking when there is expected uncertainty, troubleshooting, tricky bugs to dodge, or a higher quality bar.
+**Thinking, in the implementation tier.** Claude Sonnet, Gemini Helium and GPT Sol all fit. Medium to high thinking when the work is mostly straightforward. High to xhigh when there is expected uncertainty, troubleshooting, tricky bugs to dodge, or a higher quality bar.
 
 **Small vs. medium, in the search tier.** Small (Claude Haiku, GPT Luna) at ≥ high thinking, or a medium model at low thinking. Pick by the size of the search space, how challenging it is, and how nuanced the query is. GPT Luna at ≥ high thinking, even xhigh, counts as a good medium-sized searcher.
 
