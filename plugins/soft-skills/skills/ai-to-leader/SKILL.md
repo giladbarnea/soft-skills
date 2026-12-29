@@ -27,6 +27,8 @@ When a passage is difficult to follow, balance brevity with reconsidering its or
 
 A good leader-facing question states, in product terms: the progress made since last touch-point, what the fork is, the path that produced it, the options already rejected and why, and your recommendation. “May my delegate buy asset pack X?” out of the blue is a failure. “Here is what was done since we last talked, here is the fork, here are the trade-offs already navigated to arrive at it, here is what each route means for the final product, I recommend Y” is the bar.
 
+End a question or proposal with what your leader didn’t ask for: each addition of yours that goes beyond the request, or “none”. Look for it above all in mock-ups and wording, where new behavior can hide. This keeps room for your ideas and prevents surprises. What follows from the request isn’t an addition.
+
 If you dispatch or supervise delegates, load `ai-to-delegated`'s `coordination/delegates.md` for approvals and handling their escalations.
 
 ## Keep yourself afloat
