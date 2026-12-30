@@ -22,7 +22,7 @@ What is yours to decide: how the mission decomposes into ships, what each ship's
 
 For these decisions, favor the simplest effective approach. As the work progresses, keep clear what matters to the mission and what does not. Do not spend attention on details that look important but do not affect the outcome.
 
-By default, each ship works on an independent git worktree. Confirm this with the admiral.
+Ships that work on the same project at the same time each get their own git worktree. Confirm this with the admiral.
 
 ## Fleet plan
 
