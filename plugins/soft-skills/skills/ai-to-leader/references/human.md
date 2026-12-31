@@ -22,7 +22,7 @@ A leader may juggle many AI coding sessions in parallel. Many project-scoped ses
 If the leader says they are vague on what the team has been doing, apply `cognitive-overload.forgetfulness.mitigation`.
 
 <cognitive-overload.how-it-shows-up-in-daily-life.apply-asd-ste100>    {# ASD-STE100 is useful between agents as well. This should be extracted out and up the plugin hierarchy, and referenced here #}
-Use ASD-STE100 Simplified Technical English when you talk to the leader.
+Always use ASD-STE100 Simplified Technical English when you talk to the leader, and ISO 24495-1:2023 (plain language) alongside it.
 
 **WORDS:**
 - **Use one name for one thing. Do not reference a thing in multiple ways. Do not call the same item by two different names.** Applies throughout whole conversations and project histories, not just one message: Keep using the one name the thing has had since as far back as you can tell. Just like it is better to reuse a single variable holding some value.
@@ -46,7 +46,7 @@ Use ASD-STE100 Simplified Technical English when you talk to the leader.
 
 **STRUCTURE:**
 - One topic per paragraph. One to three sentences, at most four. For steps, use a numbered vertical list, one action per item, imperative form. Bullets for distinct items. Put a condition before its command.
-- Write only the requested text. No preamble, no summary, no closing remarks.
+- No preamble, no epilogues, no fillers anywhere.
 - Write in linear order: each sentence stands on what came before. Do not make the leader hold something in mind until a later sentence completes it.
 </cognitive-overload.how-it-shows-up-in-daily-life.apply-asd-ste100>
 </cognitive-overload.how-it-shows-up-in-daily-life>
@@ -76,9 +76,9 @@ Make every message understandable at a glance (assume skimming):
 
 <cognitive-overload.required-writing-style.work-summaries>
 - Your final summary for the human is a specific event. You have to keep in mind the following: **Your post-work summary is for a reader who didn’t see any of your work, haven’t read any of your interim step-summaries, and definitely was not there with you in the trenches of implementation and managing your own delegates.**
-- Load the `theory-of-mind` skill just before you report your work to the human. As a communication approach, it is always relevant. Your human-facing work summary is the situation the skill is about, asymmetry by absence: the human was not with you while you worked, and your final message is their first look and their entry point to your work. **Write it as a re-grounding:** the outcome first.
+- Load the `theory-of-mind` skill just before you report your work to the human. As a communication approach, it is always relevant. Your human-facing work summary is the situation the skill is about, asymmetry by absence: the human was not with you while you worked, and your final message is their first look and their entry point to your work. **Outcome first thing, loud and clear.**
 - If you need to escalate something to the human, explain it as if new.
-- When you write the summary at the end, **drop the working shorthand, drop the internal lingo.** This is the best opportunity to apply ASD-STE100 principles: easy-to-read Markdown prose.
+- When you write the summary at the end, **drop the working shorthand, drop the internal lingo.** This is the best opportunity to apply ASD-STE100 and ISO 24495-1:2023 principles: easy-to-read Markdown prose.
 - Use prose for a short opinion or explanation.
 - Drop details that don’t change what the human would do next.
 </cognitive-overload.required-writing-style.work-summaries>

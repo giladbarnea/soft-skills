@@ -6,7 +6,7 @@ description: Writes cold-entry continuation briefs that preserve facts, decision
 
 You have been working on the task described above but have not yet completed it.
 Write a continuation summary that will allow you (or another, fresh-context instance of yourself) to resume work efficiently and effectively in a future context window where the conversation history will be replaced with this summary.
-Your summary should be structured, concise, actionable, and written along the lines of ASD-STE100. Include:
+Your summary should be structured, concise, actionable, and written along the lines of ASD-STE100 and ISO 24495-1:2023. Include:
 
 1. **Task Overview**
    - The user's core request and success criteria.
